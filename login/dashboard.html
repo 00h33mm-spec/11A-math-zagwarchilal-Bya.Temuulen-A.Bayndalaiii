@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial;
+        background: linear-gradient(135deg, #43cea2, #185a9d);
+        color: white;
+        text-align: center;
+    }
+    .box {
+        background: rgba(0,0,0,0.3);
+        padding: 40px;
+        border-radius: 15px;
+    }
+    button {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h1>Welcome 🎉</h1>
+    <p>Багш нар Aмжилттай Hэвтэрлээ!!!</p>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<script>
+function logout() {
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+
+<style>
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.subjects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.15);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+    backdrop-filter: blur(6px);
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.05);
+    background: rgba(255,255,255,0.25);
+}
+
+.logout {
+    margin-top: 30px;
+    text-align: center;
+}
+
+button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>📚 Сонголтууд</h1>
+
+    <div class="subjects">
+        <div class="card" onclick="openSubject('Мэдээлэл зүй')">💻 Мэдээлэл зүй</div>
+        <div class="card" onclick="openSubject('Англи хэл')"> Англи хэл</div>
+        <div class="card" onclick="openSubject('Монгол хэл')"> Монгол хэл</div>
+        <div class="card" onclick="openSubject('Нийгэм')">🌍 Нийгэм</div>
+    <button onclick="window.location.href='math.html'">
+  📐 Математик
+</button>
+
+
+</button>
+
+
+    <div class="logout">
+        <button onclick="logout()">Logout</button>
+    </div>
+</div>
+
+<script>
+function openSubject(subject) {
+    alert(subject + " хичээл нээгдлээ 📖");
+}
+
+function logout() {
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>
